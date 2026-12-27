@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leah Benarroch Jedlicki</title>
+<meta name="claude:search" content="Personal website and portfolio of Leah Benarroch Jedlicki, engineering physicist and machine learning student. It explains her thesis on a crystal thermometer with an interactive demo, then shows her projects, background and contact links. Blush pink, plum and magenta, with an animated glass disc carrying light, and a small piano that plays.">
+<meta name="description" content="Engineering physicist and machine learning student at UCL. Bachelor's thesis on nanokelvin optical thermometry at ICE-CSIC, plus projects in market data, medical imaging and computer vision.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%233b0a2a'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23ff7a1a' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Unbounded;src:url(fonts/unbounded.woff2) format('woff2');font-weight:200 900;font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format('woff2');font-weight:300 900;font-display:swap}
+:root{color-scheme:light;--blush:#ffd3e0;--plum:#3b0a2a;--mag:#c2006f;--org:#ff7a1a;--paper:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--blush);color:var(--plum);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Figtree,sans-serif;font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:clamp(27px,3.6vw,44px)}h3{font-size:clamp(18px,1.7vw,22px)}
+p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px}img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:3px solid var(--org);outline-offset:3px}
+.band{padding:clamp(52px,7vw,104px) max(5vw,18px)}.in{max-width:1200px;margin:auto}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--blush);padding:0 max(5vw,18px)}
+nav div{max-width:1200px;margin:auto;display:flex;align-items:center;gap:clamp(12px,2.6vw,32px);min-height:60px}
+nav a{text-decoration:none;font-weight:600;padding:10px 0}nav a:hover{text-decoration:underline}
+nav a:first-child{margin-right:auto;font-family:Unbounded,sans-serif;font-size:15px}
+@media(max-width:480px){nav a{font-size:15px}nav a:first-child{font-size:14px}}
+.hero{padding:clamp(20px,3vw,44px) max(5vw,18px) 0;overflow:clip}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px;align-items:center}
+.hero h1{font-size:clamp(33px,4.7vw,60px)}
+.hero p{font-size:clamp(18px,1.6vw,21px);line-height:1.5;margin-top:22px;max-width:34ch}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 40px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;background:var(--plum);color:#fff;font-weight:600;text-decoration:none}
+.btn:hover{background:var(--mag)}.btn.o{background:none;color:var(--plum);box-shadow:inset 0 0 0 2px var(--plum)}.btn.o:hover{background:var(--plum);color:#fff}
+.hero svg{display:block;width:118%;margin-right:-18%;overflow:visible}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr);gap:0}.hero p{max-width:46ch}.act{margin-bottom:8px}.hero svg{width:112%;margin:0 -6%}}
+</style>
+<nav aria-label="Main"><div><a href="#top">Leah Benarroch</a><a href="#thesis">Thesis</a><a href="#projects">Projects</a><a href="#about">About</a></div></nav>
+<header class="hero" id="top"><div class="in">
+<div>
+<h1>Leah Benarroch Jedlicki</h1>
+<p>Engineering physicist, now studying Data Science and Machine Learning at UCL. For my thesis I helped a crystal disc sense temperature changes at the nanokelvin level.</p>
+<div class="act"><a class="btn" href="#thesis">See how it works</a><a class="btn o" href="#contact">Get in touch</a></div>
+</div>
+<svg viewBox="0 0 1000 720" role="img" aria-label="Illustration of a transparent crystal disc on a metal post, with laser light entering through a prism and circling inside its rim">
+<defs>
+<linearGradient id="post" x1="0" x2="1"><stop offset="0" stop-color="#7d1a50"/><stop offset=".32" stop-color="#ffb488"/><stop offset=".5" stop-color="#d4547a"/><stop offset="1" stop-color="#3b0a2a"/></linearGradient>
+<linearGradient id="top1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#ff9dbd" stop-opacity=".75"/></linearGradient>
+<linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#e2558c"/><stop offset=".35" stop-color="#ffc9da"/><stop offset="1" stop-color="#b3155f"/></linearGradient>
+<linearGradient id="pr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#f58bb0" stop-opacity=".6"/></linearGradient>
+</defs>
+<ellipse cx="560" cy="716" rx="330" ry="44" fill="#f3a6bf"/>
+<path d="M430 350V720H690V350Z" fill="url(#post)"/><path d="M430 392a130 46 0 0 0 260 0v46a130 46 0 0 1-260 0z" fill="#3b0a2a" opacity=".28"/>
+<path d="M130 290v34a430 160 0 0 0 860 0v-34z" fill="url(#edge)"/>
+<ellipse cx="560" cy="290" rx="430" ry="160" fill="url(#top1)"/>
+<ellipse cx="560" cy="290" rx="430" ry="160" fill="none" stroke="#fff" stroke-width="4"/>
+<path d="M340 170a430 160 0 0 1 300-37L470 440a430 160 0 0 1-190-29z" fill="#fff" opacity=".35"/>
+<path d="M370 282v22a190 70 0 0 0 380 0v-22z" fill="#d9477f" opacity=".5"/>
+<ellipse cx="560" cy="282" rx="190" ry="70" fill="#ffe6ee"/><ellipse cx="560" cy="282" rx="118" ry="43" fill="#f3a6bf"/><ellipse cx="560" cy="284" rx="62" ry="22" fill="#3b0a2a"/>
+<g fill="none" stroke-linejoin="round"><path id="w2" stroke="#ff7a1a" stroke-width="7"/><path id="w1" stroke="#c2006f" stroke-width="7"/></g>
+<path d="M262 446L-900 958" stroke="#ff7a1a" stroke-width="9"/><path d="M262 446L-300 900" stroke="#c2006f" stroke-width="5" opacity=".6"/>
+<path d="M112 372l110-26 62 54-112 30z" fill="#fff" opacity=".85"/><path d="M112 372l60 58v98l-60-60z" fill="#f0719f" opacity=".7"/><path d="M172 430l112-30v96l-112 32z" fill="url(#pr)"/>
+</svg>
+</div></header>
+
+<style>
+.th{background:var(--plum);color:#fff}
+.lead{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:end}
+.lead p{margin-top:0}.th .meta{color:#ffb9cf;margin-top:18px}
+.steps{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);margin-top:clamp(40px,6vw,80px);align-items:center}
+.steps figure,figcaption{font-size:14px;line-height:1.45;margin-top:12px;color:#ffb9cf}
+.demo{background:#560f3d;border-radius:28px;padding:clamp(18px,2.6vw,32px);margin:0}
+.demo svg{display:block;width:100%;height:210px}.demo label{display:block;font-weight:600;margin-top:8px}
+.demo input{width:100%;height:44px;accent-color:var(--org);margin:0}
+.note{font-size:14px;color:#ffb9cf;margin-top:14px}
+@media(max-width:820px){.lead,.steps{grid-template-columns:minmax(0,1fr)}}
+.rs{background:var(--mag);color:#fff}.res figure{margin:0}.res img{width:100%;border-radius:28px}.res figcaption{color:#fff}.res .big{margin-bottom:22px}.res{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,5vw,72px);align-items:center}
+.big{font:600 clamp(36px,5.2vw,70px)/1 Unbounded,sans-serif;letter-spacing:-.02em}
+.res figure{background:#fff;border-radius:28px;padding:clamp(12px,2vw,26px)}.res figcaption{color:var(--plum)}
+.res p+p{margin-top:14px}
+@media(max-width:820px){.res{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band th" id="thesis"><div class="in">
+<div class="lead"><div><h2>A crystal that whispers its temperature</h2><p class="meta">Bachelor's thesis, graded 10/10. Gravitational Astronomy Group, Institute of Space Sciences (ICE-CSIC), Feb to Jun 2026. Presented at the 8th IEEC Forum.</p></div>
+<p>Space observatories such as LISA will listen for gravitational waves at very low frequencies, where a tiny drift in temperature can look like a signal. I worked on an optical sensor built to measure those drifts.</p></div>
+
+<div class="steps">
+<div><h3>Light travels around the rim, and heat changes its note</h3>
+<p style="margin-top:14px">It is called a whispering gallery resonator, after the domes where a whisper follows the wall. Light circles inside the crystal, and the way it resonates changes very slightly with temperature. Read that change and you have a thermometer.</p>
+<p style="margin-top:14px">I worked on the control side: modelling the system, testing it in the lab and helping it perform better.</p></div>
+<div class="demo">
+<svg id="dips" role="img" aria-label="A resonance that shifts as the crystal warms"></svg>
+<label for="heat">Warm the crystal</label><input id="heat" type="range" min="0" max="100" value="17">
+<p class="note">A simple illustration of the principle, not experimental data.</p>
+</div></div>
+
+</div></section>
+
+<section class="band rs"><div class="in res"><figure><img src="img/ieec-forum.jpg" alt="Leah standing next to her research poster at the IEEC Forum" width="900" height="846" loading="lazy"><figcaption>Presenting the work at the 8th IEEC Forum.</figcaption></figure><div><div class="big">Nanokelvin</div><p>My work contributed to this system reaching nanokelvin-level precision for the first time. A nanokelvin is a billionth of a degree.</p><p>Technology like this could one day help keep precision instruments stable in space.</p><p><b>Published by the group:</b> <a href="https://doi.org/10.1103/ndy6-ny7l">Gualani et al., Physical Review Applied (2026)</a>, on making these crystals more sensitive, and <a href="https://www.researchgate.net/publication/416105423_Whispering-Gallery-Mode_Resonators_for_Low-Frequency_Optical_Thermometry">Vivek Gualani's doctoral thesis</a>, on the thermometer itself.</p></div></div></section>
+
+<style>
+.pj{background:#fff}.pj>.in>h2{margin-bottom:clamp(32px,4vw,56px)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.row+.row{margin-top:clamp(52px,7vw,104px)}.row h3{font-size:clamp(21px,2.3vw,30px)}.row p{margin-top:14px}
+.when{font-size:15px;color:#8a3b67}.row .when{margin-top:8px}
+.dots{background:var(--blush);border-radius:28px;padding:clamp(20px,3vw,40px)}
+.dots>div{display:grid;grid-template-columns:repeat(20,1fr);gap:clamp(4px,.7vw,9px)}.dots i{aspect-ratio:1;border-radius:50%;box-shadow:inset 0 0 0 1.5px #e58aac}.dots i.k{background:var(--mag);box-shadow:none}
+.dots p{font-size:15px;margin-top:18px}
+.bars{display:grid;gap:12px;margin-top:22px}.bars div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;font-size:15px}
+.bars i{grid-column:1/-1;height:14px;border-radius:9px;background:linear-gradient(var(--c),var(--c)) 0/var(--w) 100% no-repeat #f7e3ea}
+.row figure{margin:0}.row figure img{width:100%;border-radius:28px}.row figcaption{color:#7a3059}
+.row a:not(.btn){font-weight:600}
+@media(max-width:820px){.row{grid-template-columns:minmax(0,1fr)}.row .v{order:2}}
+.win{background:var(--org);color:var(--plum)}.win .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px)}
+.win h2{grid-column:1/-1}.win img{width:100%;border-radius:28px;margin-bottom:22px}.win h3{font-size:clamp(20px,2.1vw,27px)}.win p{margin-top:12px}.win .when{color:var(--plum);font-weight:600;margin-top:8px}
+.sm{background:var(--blush)}.sm .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,4vw,56px) clamp(20px,4vw,56px)}
+.sm h2{grid-column:1/-1}.sm .im{aspect-ratio:3/2;border-radius:28px;overflow:hidden;background:#fff;margin-bottom:18px}.sm .im>*{width:100%;height:100%;object-fit:cover;display:block}
+.sm p{margin-top:8px}
+@media(max-width:620px){.win .in,.sm .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band pj" id="projects"><div class="in"><h2>Projects</h2>
+<article class="row">
+<div><h3>Do patient orders predict the price?</h3><p class="when">Limit order books, Nov to Dec 2026</p>
+<p>On a crypto exchange, almost every order disappears within seconds. I asked whether knowing which ones will stay helps predict where the Bitcoin price goes next.</p>
+<p>I rebuilt Coinbase's full BTC-USD book from 742 million messages over 12 days, checked it against all 7.97 million trades, and trained models that spot the orders that stay (AUC 0.82) and the ones that trade (AUC 0.93).</p>
+<p>Then I tested the idea with rules fixed in advance. The answer was no: weighting by persistence did not improve 5-second prediction.</p>
+<p><a href="https://github.com/leahbenarroch/order-persistence">Read the code and results on GitHub</a></p></div>
+<div class="dots v"><div id="dots" role="img" aria-label="One hundred dots, two of them filled"></div><p>Out of every 100 orders, about 98 are cancelled within seconds.</p></div>
+</article>
+<article class="row">
+<figure class="v"><img src="img/gradcam.jpg" alt="A benign lesion beside a heatmap showing the model's attention spread over the surrounding skin" width="760" height="370"><figcaption>A harmless lesion the model called melanoma. The heatmap shows it looking at the skin around it. Image: ISIC, <a href="https://doi.org/10.34970/2020-ds01">SIIM-ISIC 2020 Challenge Dataset</a>, CC BY-NC 4.0, heatmap added.</figcaption></figure>
+<div><h3>Is it seeing the melanoma, or the camera?</h3><p class="when">AI for Biomedicine and Healthcare, UCL, Dec 2026</p>
+<p>I trained a deep learning model to detect melanoma, using a dataset of 32,692 skin images. It scored well, so I tried to find out why.</p>
+<div class="bars"><div><span>All test images</span><b>0.875</b><i style="--w:87.5%;--c:var(--mag)"></i></div><div><span>Only comparing images of the same resolution</span><b>0.795</b><i style="--w:79.5%;--c:var(--org)"></i></div><div><span>Age, sex and body site alone</span><b>0.652</b><i style="--w:65.2%;--c:#b58aa0"></i></div></div>
+<p class="when">ROC-AUC on the test set. 0.5 is chance.</p>
+<p>Part of its performance may come from how the images were taken, not from the lesion. Two attempts to fix that did not remove the effect.</p></div>
+</article>
+</div></section>
+
+<section class="band win"><div class="in"><h2>Two wins in London</h2>
+<article><img src="img/g-research.jpg" alt="The team of five in front of the projected G-Research trading game leaderboard" width="1100" height="733" loading="lazy"><h3>G-Research London Quant Challenge</h3><p class="when">Round 3 winners, Nov 2026</p><p>A 2,000-turn game among about 30 teams: accept a reward and you are locked out for 15 turns. Our team of five won the round with the largest prize. The strategy accepts an offer only when it beats what we expect to lose while locked out, and learns the odds as it plays.</p></article>
+<article><img src="img/algosoup.jpg" alt="The team of five around a table with their laptops at the hackathon" width="1100" height="733" loading="lazy"><h3>algosoup FDE Hackathon</h3><p class="when">Winning team, Dec 2026</p><p>In three hours, and among more than 60 builders, our team of five built Marx: a platform that transcribes a political debate and fact-checks it while people are still talking.</p></article>
+</div></section>
+
+<section class="band sm"><div class="in"><h2>Things I built earlier</h2>
+<article><div class="im"><img src="img/signify.jpg" alt="Webcam view recognising a hand sign as the letter N" loading="lazy"></div><h3>Signify</h3><p class="when">Sep to Dec 2025</p><p>A webcam system in Python that reads hand signs in real time and turns them into text and speech.</p></article>
+<article><div class="im"><img src="img/beamforming.jpg" alt="Diagram of the beamforming network: fibre Bragg gratings in four channels feed an antenna array that points five beams" loading="lazy" style="object-fit:contain;padding:16px"></div><h3>Steering antennas with light</h3><p class="when">RF and Microwave Research Group, UPC, Apr to Jun 2025</p><p>Design and simulation of a photonic beamforming system, using fibre Bragg gratings as tunable delays to point an antenna array.</p></article>
+<article><div class="im"><img src="img/heart.jpg" alt="Oscilloscope screen showing a regular pulse signal" loading="lazy"></div><h3>Heart rate monitor</h3><p class="when">Sep 2024 to Jan 2025</p><p>A pulse sensor and an Arduino, from the raw signal on the oscilloscope to a live reading.</p></article>
+<article><div class="im"><img src="img/bacsele.jpg" alt="Homepage of Bac &amp; Sele Academy with handwritten physics notes" loading="lazy" style="object-position:top"></div><h3>Bac &amp; Sele Academy</h3><p class="when">Jun to Dec 2022</p><p>A website where I shared my handwritten physics, maths and chemistry notes with students facing the French Baccalauréat and the Spanish Selectividad.</p></article>
+</div></section>
+
+<style>
+.ab{background:#fff}.ab .row{align-items:start}.me{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(24px,5vw,72px);align-items:center;margin-bottom:clamp(40px,6vw,72px)}.me img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:50%/42%}.me p{margin-top:14px}@media(max-width:700px){.me{grid-template-columns:minmax(0,1fr)}.me img{max-width:280px}}.ab h2{margin-bottom:22px}.ab .me h2{margin-bottom:22px}
+dl{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,3vw,44px)}@media(max-width:820px){dl{display:block}}dl div{padding:18px 0;border-top:2px solid var(--blush)}dt{font:600 17px/1.35 Unbounded,sans-serif}dd{margin:6px 0 0}
+.keys{display:flex;position:relative;height:clamp(150px,20vw,220px);margin-top:clamp(40px,6vw,72px);border-radius:0 0 18px 18px;touch-action:manipulation}
+.keys button{border:0;padding:0;cursor:pointer;transition:background .15s}
+.keys .w{flex:1;background:var(--blush);border-right:3px solid #fff;border-radius:0 0 12px 12px}.keys .b{position:absolute;top:0;width:7.4%;height:60%;background:var(--plum);border-radius:0 0 9px 9px;transform:translateX(-50%)}
+.keys button:hover{background:#ffb1ca}.keys .b:hover{background:#6a1a4c}.keys button.on{background:var(--org)!important}
+.sk{columns:2;column-gap:clamp(24px,5vw,72px);margin-top:clamp(36px,5vw,60px)}.sk p{break-inside:avoid;margin-bottom:14px}@media(max-width:620px){.sk{columns:1}}
+footer{background:var(--plum);color:#fff}footer h2{max-width:20ch}footer p{margin-top:18px}
+footer ul{list-style:none;margin:32px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:12px 36px;font-size:19px;font-weight:600}footer li a{display:inline-block;padding:8px 0;overflow-wrap:anywhere}footer a:hover{color:var(--org)}
+</style>
+<section class="band ab" id="about"><div class="in">
+<div class="me"><img src="img/leah.jpg" alt="Leah smiling at an outdoor café table" width="900" height="1125" loading="lazy"><div><h2>Barcelona, then London</h2>
+<p>I grew up in Barcelona, went to the French school there, and finished first in my year. I speak Spanish, French and Catalan as a native, and English fluently.</p>
+<p>Physics taught me to distrust a result until I have tried to break it. That is what I now bring to machine learning.</p>
+<p>Outside the lab I have danced jazz for 15 years and played the piano for 13. I have also been a class representative, a camp counsellor, and a maths and physics tutor.</p></div></div>
+<dl><div><dt>University College London</dt><dd>MSc Data Science and Machine Learning, 2026 to 2027</dd></div>
+<div><dt>Polytechnic University of Catalonia</dt><dd>BSc Engineering Physics, 2022 to 2026. GPA 8.02/10, thesis 10/10, first year fully funded for academic excellence.</dd></div>
+<div><dt>Lycée Français de Barcelone</dt><dd>French and Spanish Baccalaureates, 2022. 19.3/20, ranked first, with the jury's congratulations. One of 5 students out of 200 selected for the Concours Général in mathematics.</dd></div></dl>
+<div class="keys" id="keys" role="group" aria-label="A small piano you can play"></div>
+<div class="sk"><p><b>Languages:</b> Python, MATLAB, C</p><p><b>Machine learning:</b> PyTorch, TensorFlow, scikit-learn, NumPy, pandas, SciPy</p><p><b>Lab and simulation:</b> Simulink, LabVIEW, VPIphotonics, Arduino</p><p><b>Workflow:</b> Git, GitHub Actions, pytest, LaTeX</p></div>
+</div></section>
+
+<footer class="band" id="contact"><div class="in"><h2>Looking for a graduate role from October 2027</h2>
+<p>Machine learning, data science or quantitative research, in London, Barcelona or Madrid.</p>
+<ul><li><a href="mailto:leah.jedlicki.26@ucl.ac.uk">leah.jedlicki.26@ucl.ac.uk</a></li><li><a href="https://www.linkedin.com/in/leah-benarroch-jedlicki-443b94243/">LinkedIn</a></li><li><a href="https://github.com/leahbenarroch">GitHub</a></li></ul></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i), still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+// Light circling inside the rim of the disc
+const ring=(r,m,a,ph)=>{let d='';for(let i=0;i<=360;i++){const t=i*Math.PI/180,q=r+a*Math.cos(m*t+ph);d+=(i?'L':'M')+(560+430*q*Math.cos(t)).toFixed(1)+' '+(290+160*q*Math.sin(t)).toFixed(1)}return d+'Z'};
+const light=t=>{$('w1').setAttribute('d',ring(.9,28,.035,t/500));$('w2').setAttribute('d',ring(.78,24,.035,-t/650))};
+light(0);
+let seen=true;new IntersectionObserver(e=>seen=e[0].isIntersecting).observe($('top'));
+if(!still)requestAnimationFrame(function f(t){if(seen)light(t);requestAnimationFrame(f)});
+
+// Thermometer demo, qualitative only
+const heat=$('heat'),dips=$('dips');
+const demo=()=>{
+  const s=+heat.value/100,W=dips.clientWidth||600,H=210,a=W*.24,b=a+W*(.06+.5*s),g=W*.024;
+  heat.setAttribute('aria-valuetext',s<.34?'cool':s<.67?'warm':'warmer');
+  const curve=c=>{let d='';for(let x=0;x<=W;x+=2)d+=(x?'L':'M')+x+' '+(40+110/(1+((x-c)/g)**2)).toFixed(1);return d};
+  dips.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  dips.innerHTML=`<g fill="none" stroke-width="4"><path d="${curve(a)}" stroke="#ffb9cf" stroke-width="2.5" stroke-dasharray="6 7"/><path d="${curve(b)}" stroke="#ff7a1a"/></g>
+  <g fill="#fff" font-size="15" text-anchor="middle" font-weight="600"><text x="${a}" y="182">cold</text><text x="${b}" y="${b-a<60?202:182}">warm</text></g>`};
+heat.addEventListener('input',demo);const ro=new ResizeObserver(demo);ro.observe(dips);
+
+$('dots').innerHTML=Array.from({length:100},(_,i)=>`<i${i==33||i==72?' class="k"':''}></i>`).join('');
+
+// One octave of piano
+let ac;const N=['C','D','E','F','G','A','B','C'],S=[0,2,4,5,7,9,11,12],B=[[1,1,'C sharp'],[3,2,'D sharp'],[6,4,'F sharp'],[8,5,'G sharp'],[10,6,'A sharp']];
+$('keys').innerHTML=N.map((n,i)=>`<button class="w" data-s="${S[i]}" aria-label="${n}"></button>`).join('')+B.map(([s,p,n])=>`<button class="b" data-s="${s}" style="left:${p*12.5}%" aria-label="${n}"></button>`).join('');
+$('keys').addEventListener('click',e=>{const k=e.target.closest('button');if(!k)return;k.classList.add('on');setTimeout(()=>k.classList.remove('on'),220);
+  try{ac??=new (window.AudioContext||webkitAudioContext)();ac.resume();const f=261.63*2**(k.dataset.s/12),t=ac.currentTime;
+  [1,2,3,4].forEach((h,i)=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f*h;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime([.22,.09,.04,.02][i],t+.008);g.gain.exponentialRampToValueAtTime(.0001,t+1.6/h**.5);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+1.7)})}catch{}});
+}
+</script>
+</body>
+</html>
