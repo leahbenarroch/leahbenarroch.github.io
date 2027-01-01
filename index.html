@@ -92,7 +92,7 @@ nav a{white-space:nowrap;text-decoration:none;font-weight:600;padding:10px 0}nav
 .when{font-size:15px;color:#8a3b67}.row .when{margin-top:8px}
 .dots{background:var(--blush);border-radius:28px;padding:clamp(20px,3vw,40px)}
 .dots>div{display:grid;grid-template-columns:repeat(20,1fr);gap:clamp(4px,.7vw,9px)}.dots i{aspect-ratio:1;border-radius:50%;box-shadow:inset 0 0 0 1.5px #e58aac}.dots i.k{background:var(--mag);box-shadow:none}
-.dots p{font-size:15px;margin-top:18px}
+.dots p{font-size:15px;margin-top:18px}.box{background:var(--blush);border-radius:28px;padding:clamp(20px,3vw,40px)}.box .bars{margin:0;gap:20px}.box .bars div{font-size:17px}.box .bars i{height:20px;background-color:#fff}.box p.when{margin-top:20px;color:var(--plum)}
 .bars{display:grid;gap:12px;margin-top:22px}.bars div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;font-size:15px}
 .bars i{grid-column:1/-1;height:14px;border-radius:9px;background:linear-gradient(var(--c),var(--c)) 0/var(--w) 100% no-repeat #f7e3ea}
 .row figure{margin:0}.row figure img{width:100%;border-radius:28px}.row figcaption{color:#7a3059}
@@ -109,11 +109,11 @@ nav a{white-space:nowrap;text-decoration:none;font-weight:600;padding:10px 0}nav
 <article class="row">
 <div><h3>Do patient orders predict the price?</h3><p class="when">Limit order books, Nov to Dec 2026</p>
 <p class="tech">Python, gradient boosting, bootstrap statistics</p>
-<p>On a crypto exchange, almost every order disappears within seconds. I asked whether knowing which ones will stay helps predict where the Bitcoin price goes next.</p>
+<p>On a crypto exchange, almost every order is cancelled without ever trading. I asked whether knowing which ones will stay helps predict where the Bitcoin price goes next.</p>
 <p>I rebuilt Coinbase's full BTC-USD book from 742 million messages over 12 days, checked it against all 7.97 million trades, and trained models that spot the orders that stay (AUC 0.82) and the ones that trade (AUC 0.93).</p>
 <p>Then I tested the idea with rules fixed in advance. The answer was no: weighting by persistence did not improve 5-second prediction.</p>
 <p><a href="https://github.com/leahbenarroch/order-persistence">Read the code and results on GitHub</a></p></div>
-<div class="dots v"><div id="dots" role="img" aria-label="One hundred dots, two of them filled"></div><p>Out of every 100 orders, about 98 are cancelled within seconds.</p></div>
+<div class="dots v"><div id="dots" role="img" aria-label="One hundred dots, two of them filled"></div><p>Out of every 100 orders, about 98 are cancelled without ever trading.</p></div>
 </article>
 <article class="row">
 <figure class="v"><img src="img/gradcam.jpg" alt="A benign lesion beside a heatmap showing the model's attention spread over the surrounding skin" width="1304" height="638"><figcaption>A harmless lesion the model called melanoma. The heatmap shows it looking at the skin around it. Image: ISIC, <a href="https://doi.org/10.34970/2020-ds01">SIIM-ISIC 2020 Challenge Dataset</a>, CC BY-NC 4.0, heatmap added.</figcaption></figure>
